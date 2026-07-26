@@ -5,8 +5,6 @@
 I'm a freelance game/application developer with education from The University of Arizona.
 Currently working on making the game development process easier for everyone.
 
-Humbly looking for any offers. Let me know!
-
 ## Contact
 
 Questions? ask them [here](https://github.com/weebweeb/weebweeb/issues)
